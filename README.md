@@ -1,12 +1,18 @@
 # Easy random sampling in PostgreSQL
 
-Source code to accompany my November&nbsp;24,&nbsp;2026 article,
-"A random sampling index in PostgreSQL - Avoid a DevOps rat race"
-(
-[LinkedIn](https://www.linkedin.com/pulse/random-sampling-postgresql-avoid-devops-rat-race-paul-marcelin-vrirc) |
-[blog](https://sqlxpert.github.io/2026/11/24/postgresql-random-sampling-index-avoid-devops-rat-race.html)
-),
-about defining a systematic stratified sample index in PostgreSQL, to get accurate and precise results for large data sets without bigger hardware or more hardware
+- Source code to accompany my November&nbsp;24,&nbsp;2026 article,
+  "A random sampling index in PostgreSQL - Avoid a DevOps rat race"
+  (
+  [LinkedIn](https://www.linkedin.com/pulse/random-sampling-postgresql-avoid-devops-rat-race-paul-marcelin-vrirc) |
+  [blog](https://sqlxpert.github.io/2026/11/24/postgresql-random-sampling-index-avoid-devops-rat-race.html)
+  ),
+  about defining a systematic stratified sampling index in PostgreSQL, to get
+  accurate and precise results for a large data set without bigger hardware or
+  more hardware
+- Supports PostgreSQL&nbsp;18 and 19
+- Tested in Amazon&nbsp;RDS, with `postgres` engine version `18.6`&nbsp;, plus 
+  `19.0-R1` in the
+  [Database Preview Environment](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/create-db-instance-in-preview-environment.html)
 
 ## SQL formatting
 

@@ -5,7 +5,7 @@
 
 
 -- create database, domains, table, views, sampling function
--- postgresql 18
+-- postgresql 18, 19
 
 
 

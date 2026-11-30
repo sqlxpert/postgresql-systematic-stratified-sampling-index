@@ -64,7 +64,8 @@ cross join generate_series(1, src.count) as obs(
 
 vacuum analyze observ;
 -- analyze alone does not populate visibility map
--- as of postgresql 19, can use analyze alone because a table scan sets the map
+-- as of postgresql 19, the first full table scan resulting from a select query
+-- populates the visibility map, but create index still does not
 
 
 
